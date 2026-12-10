@@ -1,0 +1,168 @@
+# Omarchy shell visual tokens for Alpine 60 (Balsam Fir & Firelit Cedar).
+
+[bar]
+background       = "#0e1b14"
+background-alpha = 0.94
+text             = "#efe0d2"
+active           = "#ea8238"
+scale-with-font  = true
+size-horizontal  = 28
+size-vertical    = 30
+
+[hyprland]
+active-border            = "rgb(e85140) rgb(ea8238) rgb(f0b942) 45deg"
+active-border-foreground = "rgb(fad374) rgb(ea8238) 90deg"
+
+[controls]
+normal-color        = "#efe0d2"
+normal-fill-alpha   = 0.05
+normal-border       = "#925d46"
+normal-border-width = 1
+normal-border-alpha = 0.42
+
+hover-cursor-color        = "#f7ede2"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#ea8238"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.58
+
+focus-color        = "#fcf7f0"
+focus-fill-alpha   = 0.17
+focus-border       = "#f0b942"
+focus-border-width = 1
+focus-border-alpha = 0.80
+
+selected-color        = "#fcf7f0"
+selected-fill-alpha   = 0.24
+selected-border       = "#ea8238"
+selected-border-width = 0
+selected-border-alpha = 0.86
+
+pressed-color        = "#f0b942"
+pressed-fill-alpha   = 0.28
+selection-color      = "#e85140"
+selection-fill-alpha = 0.34
+
+[spacing]
+scale = 1.02
+scale-with-font = true
+control-gap = 8
+control-padding-x = 11
+control-padding-y = 6
+input-padding-y = 7
+control-height = 29
+popup-row-height = 30
+row-gap = 8
+row-padding-x = 13
+label-gap = 4
+panel-gap = 15
+panel-padding = 19
+popup-padding = 15
+dropdown-width = 246
+searchable-dropdown-width = 266
+number-field-width = 122
+searchable-popup-min-height = 224
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+title = 14
+heading = 16
+display = 24
+display-large = 28
+icon-small = 11
+icon = 14
+icon-large = 18
+
+[popups]
+background       = "#2a1a12"
+background-alpha = 0.96
+text             = "#efe0d2"
+border           = "#ea8238"
+border-alpha     = 0.86
+
+[tooltip]
+background       = "#0a140f"
+background-alpha = 0.97
+text             = "#efe0d2"
+border           = "#f0b942"
+border-alpha     = 0.78
+
+[notifications]
+background       = "#2a1a12"
+background-alpha = 0.96
+text             = "#efe0d2"
+border           = "#ea8238"
+border-alpha     = 0.86
+countdown        = "#f0b942"
+
+[launcher]
+background                 = "#0e1b14"
+background-alpha           = 0.96
+text                       = "#efe0d2"
+border                     = "#ea8238"
+border-alpha               = 0.84
+border-width               = 2
+scrim                      = "#060d09"
+scrim-alpha                = 0.60
+selected-background        = "#462b1e"
+selected-background-alpha  = 0.94
+selected-text              = "#fcf7f0"
+selected-border            = "#f0b942"
+selected-border-alpha      = 0.92
+selected-border-width      = 0
+selected-border-width-left = 4
+
+[menu]
+background                 = "#0e1b14"
+background-alpha           = 0.96
+text                       = "#efe0d2"
+border                     = "#ea8238"
+border-alpha               = 0.84
+border-width               = 2
+scrim                      = "#060d09"
+scrim-alpha                = 0.60
+selected-background        = "#462b1e"
+selected-background-alpha  = 0.94
+selected-text              = "#fcf7f0"
+selected-border            = "#f0b942"
+selected-border-alpha      = 0.92
+selected-border-width      = 0
+selected-border-width-left = 4
+
+[polkit]
+background       = "#0a140f"
+background-alpha = 0.97
+text             = "#efe0d2"
+text-error       = "#f47464"
+border           = "#ea8238"
+border-error     = "#f47464"
+border-alpha     = 0.94
+scrim            = "#060d09"
+scrim-alpha      = 0.64
+accent           = "#ea8238"
+
+[lock]
+background       = "#0a140f"
+background-alpha = 0.95
+text             = "#efe0d2"
+placeholder      = "#bea796"
+text-error       = "#f47464"
+border           = "#ea8238"
+border-active    = "#fad374"
+border-error     = "#f47464"
+border-alpha     = 0.94
+selection        = "#462b1e"
+selection-alpha  = 0.64
+
+[image-picker]
+scrim                   = "#060d09"
+scrim-alpha             = 0.62
+text                    = "#efe0d2"
+selected-border         = "#f0b942"
+selected-border-alpha   = 1.0
+unselected-border       = "#462b1e"
+unselected-border-alpha = 0.50

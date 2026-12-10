@@ -1,0 +1,76 @@
+# Alpine 60 — Canonical Omarchy 4.5+ Base24 Dark Palette (Moodring Opal 1.5 Non-Rainbow)
+# Deep balsam fir (#0e1b14) stepping into warm firelit cedar panels (#2a1a12), Cygnus snow cream (#efe0d2),
+# cinnamon ember muted ink (#925d46), blazing 1984 Toyota Heritage tri-stripe (Freeborn holly red,
+# Heritage tangerine, Halogen brass gold), balsam wreath pine, and frosted winter sage/pewter/cranberry.
+
+mode = "dark"
+theme_type = "dark"
+
+# Core UI roles
+accent = "#ea8238"
+cursor = "#f7ede2"
+foreground = "#efe0d2"
+background = "#0e1b14"
+selection_foreground = "#060d09"
+selection_background = "#ea8238"
+active_border_color = "#ea8238"
+active_tab_background = "#2a1a12"
+hyprland_active_border = "rgb(e85140) rgb(ea8238) rgb(f0b942) 45deg"
+hyprland_inactive_border = "rgb(462b1e) rgb(2a1a12) 45deg"
+
+# Canonical short & long Omarchy surface / text roles (both sets required)
+bg = "#0e1b14"
+dark_bg = "#0a140f"
+darker_bg = "#060d09"
+lighter_bg = "#2a1a12"
+dark_background = "#0a140f"
+darker_background = "#060d09"
+lighter_background = "#2a1a12"
+
+fg = "#efe0d2"
+dark_fg = "#bea796"
+light_fg = "#f7ede2"
+bright_fg = "#fcf7f0"
+dark_foreground = "#bea796"
+light_foreground = "#f7ede2"
+bright_foreground = "#fcf7f0"
+
+selection = "#462b1e"
+muted = "#925d46"
+
+# Semantic Base16 accents — strictly non-rainbow 1984 Heritage tri-stripe & Christmas evergreen
+red = "#e85140"
+orange = "#ea8238"
+yellow = "#f0b942"
+green = "#5ca872"
+cyan = "#889e85"
+blue = "#7f8f86"
+magenta = "#cf7668"
+purple = "#cf7668"
+brown = "#b8845b"
+
+# Base24 bright companions (strictly brighter than normal counterparts)
+bright_red = "#f47464"
+bright_yellow = "#fad374"
+bright_green = "#7ec492"
+bright_cyan = "#a9bfa6"
+bright_blue = "#a1b2a8"
+bright_magenta = "#e6998c"
+
+# Mirrored ANSI 0–15 compatibility
+color0 = "#0e1b14"
+color1 = "#e85140"
+color2 = "#5ca872"
+color3 = "#f0b942"
+color4 = "#7f8f86"
+color5 = "#cf7668"
+color6 = "#889e85"
+color7 = "#efe0d2"
+color8 = "#925d46"
+color9 = "#f47464"
+color10 = "#7ec492"
+color11 = "#fad374"
+color12 = "#a1b2a8"
+color13 = "#e6998c"
+color14 = "#a9bfa6"
+color15 = "#fcf7f0"

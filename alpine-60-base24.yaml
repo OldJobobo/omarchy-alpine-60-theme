@@ -1,0 +1,36 @@
+system: "base24"
+name: "Alpine 60"
+slug: "alpine-60"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- balsam fir, firelit cedar & cygnus snow neutrals ---
+  base00: "#0E1B14" # Deep Balsam Fir     - default background
+  base01: "#2A1A12" # Firelit Cabin Cedar - lighter background (panels, popovers)
+  base02: "#462B1E" # Hearth Mahogany     - selection background
+  base03: "#925D46" # Cinnamon Ember      - comments, dividers, muted metadata
+  base04: "#BEA796" # Toasted Wool Slate  - dark foreground (secondary labels)
+  base05: "#EFE0D2" # Cygnus Snow Cream   - default foreground
+  base06: "#F7EDE2" # Warm Tallow Frost   - light foreground (cursor, emphasis)
+  base07: "#FCF7F0" # Summit Powder White - brightest foreground
+
+  # --- 1984 heritage tri-stripe & christmas spruce accents ---
+  base08: "#E85140" # Freeborn Holly Red  - red / error
+  base09: "#EA8238" # Heritage Tangerine  - orange / primary accent
+  base0A: "#F0B942" # Halogen Brass Gold  - yellow / warning
+  base0B: "#5CA872" # Balsam Wreath Pine  - green / success
+  base0C: "#889E85" # Frosted Spruce Sage - cyan / winter foliage tone
+  base0D: "#7F8F86" # Pine Shadow Pewter  - blue / restrained alpine stone
+  base0E: "#CF7668" # Mulled Holly Berry  - magenta / warm cranberry syntax
+  base0F: "#B8845B" # Saddle Plaid Cedar  - brown / FJ60 interior timber
+
+  # --- base24 extension ---
+  base10: "#0A140F" # Deep Fir Shadow     - darker background
+  base11: "#060D09" # Midnight Bough      - darkest background
+  base12: "#F47464" # Taillight Crimson   - bright red
+  base13: "#FAD374" # High-Beam Tungsten  - bright yellow
+  base14: "#7EC492" # Lit Garland Spruce  - bright green
+  base15: "#A9BFA6" # Snow-Dusted Sage    - bright cyan
+  base16: "#A1B2A8" # Frosted Chrome Mist - bright blue
+  base17: "#E6998C" # Alpenglow Cranberry - bright magenta

@@ -1,0 +1,65 @@
+# Alpine 60 btop theme — Deep Balsam Fir (#0e1b14), Firelit Cabin Cedar (#2a1a12), 1984 Heritage Tri-Stripe
+theme[main_bg]="#0e1b14"
+theme[main_fg]="#efe0d2"
+theme[title]="#fcf7f0"
+theme[hi_fg]="#ea8238"
+theme[selected_bg]="#462b1e"
+theme[selected_fg]="#fcf7f0"
+theme[inactive_fg]="#925d46"
+theme[graph_text]="#bea796"
+theme[meter_bg]="#2a1a12"
+theme[proc_misc]="#fad374"
+
+# Box outlines — 1984 Heritage tri-stripe & Christmas balsam wreath
+theme[cpu_box]="#ea8238"
+theme[mem_box]="#5ca872"
+theme[net_box]="#e85140"
+theme[proc_box]="#f0b942"
+theme[div_line]="#462b1e"
+
+# Temperature graph
+theme[temp_start]="#5ca872"
+theme[temp_mid]="#f0b942"
+theme[temp_end]="#e85140"
+
+# CPU graph
+theme[cpu_start]="#889e85"
+theme[cpu_mid]="#ea8238"
+theme[cpu_end]="#f0b942"
+
+# Mem/Disk meters
+theme[free_start]="#5ca872"
+theme[free_mid]="#889e85"
+theme[free_end]="#a9bfa6"
+theme[cached_start]="#b8845b"
+theme[cached_mid]="#cf7668"
+theme[cached_end]="#e6998c"
+theme[available_start]="#f0b942"
+theme[available_mid]="#ea8238"
+theme[available_end]="#e85140"
+theme[used_start]="#5ca872"
+theme[used_mid]="#7ec492"
+theme[used_end]="#fad374"
+
+# Network graphs
+theme[download_start]="#5ca872"
+theme[download_mid]="#889e85"
+theme[download_end]="#a9bfa6"
+theme[upload_start]="#ea8238"
+theme[upload_mid]="#f0b942"
+theme[upload_end]="#fad374"
+
+# Process graph
+theme[process_start]="#889e85"
+theme[process_mid]="#b8845b"
+theme[process_end]="#ea8238"
+
+# Graph gradient
+theme[gradient_color_0]="#0e1b14"
+theme[gradient_color_1]="#2a1a12"
+theme[gradient_color_2]="#462b1e"
+theme[gradient_color_3]="#925d46"
+theme[gradient_color_4]="#b8845b"
+theme[gradient_color_5]="#ea8238"
+theme[gradient_color_6]="#f0b942"
+theme[gradient_color_7]="#fad374"
